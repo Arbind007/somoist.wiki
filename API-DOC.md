@@ -18,6 +18,6 @@ Base Url : http://localhost:8080
 ### Params :
 * data: data from arduino   
 * Response:
-* status : returns data from soil moisture sensor if login is successfully else Failure
+* status : returns data from soil moisture sensor if successful else Failure
 ### Sample Response :
 {" : 25%"}

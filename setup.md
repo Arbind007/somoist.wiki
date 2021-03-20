@@ -1,5 +1,5 @@
 #Frontend
-git clone git@github.com:Arbind007/somoist.git
+->git clone git@github.com:Arbind007/somoist.git
 -> npm install
 -> cd somoist
 -> npm start

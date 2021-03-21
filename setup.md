@@ -1,19 +1,19 @@
-#Frontend
-->git clone git@github.com:Arbind007/somoist.git
--> npm install
--> cd somoist
--> npm start
+# Frontend
+- [x] git clone git@github.com:Arbind007/somoist.git
+- [x] npm install
+- [x] cd somoist
+- [x] npm start
 
-#Backend
--> git clone -b backend git@github.com:Arbind007/somoist.git
--> install node
--> For mac(Mongo.db)
-    ->brew tap mongodb/brew
-    ->brew install mongodb-community@4.4
--> npm install express
--> npm install cors
--> npm install serialport
--> node server.js
+# Backend
+- [x] git clone -b backend git@github.com:Arbind007/somoist.git
+- [x] install node
+- [x] For mac(Mongo.db)
+    - [x] brew tap mongodb/brew
+    - [x] brew install mongodb-community@4.4
+- [x] npm install express
+- [x] npm install cors
+- [x] npm install serialport
+- [x] node server.js
 
-#Arduino 
-Upload the code present in /backend/tempnode/tempnode.ino to your arduino
+# Arduino 
+- [x] Upload the code present in /backend/tempnode/tempnode.ino to your arduino
